@@ -1,0 +1,6 @@
+# Public crawl discovery; no user-agent-specific permissions changed.
+User-agent: *
+Disallow:
+
+Sitemap: https://itoshiyou.github.io/sitemap.xml
+Sitemap: https://itoshiyou.github.io/thebonjin/sitemap.xml
